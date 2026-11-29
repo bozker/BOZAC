@@ -1,6 +1,6 @@
 # BOZAC
 
-An auto clicker for Windows. Set how fast, which button and where, then start and stop it from anywhere with a hotkey.
+An auto clicker for Windows. Set how fast, which button and where, then start and stop it from anywhere with a keybind.
 
 ![BOZAC](screenshots/main.png)
 
@@ -12,7 +12,7 @@ An auto clicker for Windows. Set how fast, which button and where, then start an
 - **Left, right or middle** button, **single or double** clicks
 - Click a **set number of times**, or **until you stop it**
 - Click **wherever the mouse is**, or at a **fixed spot** you pick on screen
-- **Start and stop from anywhere** with a hotkey: F6, or any key or combination you like
+- **Start and stop from anywhere** with a keybind: F6, or any key or combination you like, set right on the window
 - Shows the **real clicks per second** while it runs
 - **Keeps your PC responsive**: if Windows gets busy delivering mouse input, BOZAC spaces its clicks out instead of piling them up, so your own mouse and keyboard never lag behind
 - **Light and pitch-black themes**, and an always-on-top option

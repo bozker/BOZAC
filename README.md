@@ -9,13 +9,14 @@ An auto clicker for **Windows, macOS and Linux**. Set how fast, which button and
 ## What it does
 
 - **Any speed**: from once every few hours down to **1,000 clicks a second**, on an exact, steady schedule
-- **Left, right or middle** button, **single or double** clicks
+- **Left, right or middle** button, **single, double or triple** clicks
 - Click a **set number of times**, or **until you stop it**
 - Click **wherever the mouse is**, or at a **fixed spot** you pick on screen
 - **Start and stop from anywhere** with a keybind: F6, or any key or combination you like, set right on the window
 - Shows the **real clicks per second** while it runs
 - **Keeps your computer responsive**: if the system gets busy delivering mouse input, BOZAC spaces its clicks out instead of piling them up, so your own mouse and keyboard never lag behind
 - **Light and pitch-black themes**, and an always-on-top option
+- **Small and quick**: a download of a few megabytes on Windows and Linux, and it opens instantly
 
 <table>
   <tr>
@@ -35,8 +36,8 @@ From the **[latest release](https://github.com/bozker/BOZAC/releases/latest)**:
 | | File |
 |---|---|
 | **Windows** 10 or 11 | `BOZAC-Setup-<version>.exe` |
-| **Mac** with Apple silicon (M1 and newer) | `BOZAC-mac-arm64.zip` |
-| **Mac** with an Intel processor | `BOZAC-mac-x64.zip` |
+| **Mac** with Apple silicon (M1 and newer) | `BOZAC-mac-arm64.zip`, from **[BOZAC 2.0](https://github.com/bozker/BOZAC/releases/tag/v2.0.0)** for now: 3.0 for Mac is coming soon |
+| **Mac** with an Intel processor | `BOZAC-mac-x64.zip`, from **[BOZAC 2.0](https://github.com/bozker/BOZAC/releases/tag/v2.0.0)** for now |
 | **Linux** (Ubuntu 22.04 and newer, Fedora, Arch, SteamOS and others) | `BOZAC-x86_64.AppImage` |
 
 ### Windows
@@ -51,7 +52,7 @@ Unzip it (double-click) and drag **BOZAC** into **Applications**. It isn't signe
 2. Open **System Settings > Privacy & Security**, scroll down and click **Open Anyway** next to BOZAC.
 3. Press **Start** in BOZAC: macOS asks to let BOZAC control your computer. Turn BOZAC on under **Privacy & Security > Accessibility**, then press Start again. (Clicking for you needs this; the keybind doesn't.) After installing a new version you may need to turn it on again.
 
-macOS 13 (Ventura) or newer.
+macOS 13 (Ventura) or newer. (BOZAC 2.0 for Mac looks a little different from the pictures above: 3.0 for Mac is coming soon.)
 
 ### Linux
 
@@ -77,6 +78,12 @@ BOZAC never connects to the internet and collects nothing. Its settings are save
 - **Windows**: **Settings > Apps > BOZAC > Uninstall** (removes its settings too).
 - **Mac**: drag BOZAC from Applications to the Bin.
 - **Linux**: delete the AppImage.
+
+## Made with Slint
+
+BOZAC's window is built with [Slint](https://slint.dev), used under the Slint Royalty-free Desktop, Mobile, and Web Applications License.
+
+<a href="https://slint.dev"><img src="screenshots/made-with-slint.png" alt="#MadeWithSlint" width="212"></a>
 
 ## About
 

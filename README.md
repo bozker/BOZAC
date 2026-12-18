@@ -16,6 +16,7 @@ An auto clicker for **Windows, macOS and Linux**. Set how fast, which button and
 - Shows the **real clicks per second** while it runs
 - **Keeps your computer responsive**: if the system gets busy delivering mouse input, BOZAC spaces its clicks out instead of piling them up, so your own mouse and keyboard never lag behind
 - **Light and pitch-black themes**, and an always-on-top option
+- **Updates itself** (Windows and Linux): when a new version is out, a red dot appears on the bozac logo, and one click on **Update** installs it. It never interrupts your clicking
 - **Small and quick**: a download of a few megabytes on Windows and Linux, and it opens instantly
 
 <table>
@@ -71,7 +72,7 @@ Some games, especially online games with anti-cheat, don't allow auto clickers, 
 
 ## Privacy
 
-BOZAC never connects to the internet and collects nothing. Its settings are saved on your computer (Windows: `AppData\Roaming\BOZAC`, Mac: `~/Library/Application Support/BOZAC`, Linux: `~/.config/BOZAC`).
+BOZAC collects nothing about you. It goes online only for updates: when it opens, it asks GitHub for the latest version number, and it downloads a new version only when you click **Update**. GitHub sees your IP address, as any website does. To turn the check off, click the bozac logo and untick **Check for updates on opening**. Its settings are saved on your computer (Windows: `AppData\Roaming\BOZAC`, Mac: `~/Library/Application Support/BOZAC`, Linux: `~/.config/BOZAC`).
 
 ## Uninstall
 
